@@ -1,0 +1,27 @@
+<div class="page">
+  <header class="hero">
+    <p class="eyebrow">Angular UI Portfolio</p>
+    <h1>{{ name }}</h1>
+    <p class="subtitle">
+      A clean and modern portfolio starter built with Angular standalone components.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#projects">View Projects</a>
+      <a class="btn" href="mailto:hello@example.com">Contact</a>
+    </div>
+  </header>
+
+  <main id="projects" class="projects">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <article class="card" *ngFor="let project of projects">
+        <h3>{{ project.title }}</h3>
+        <p>{{ project.description }}</p>
+        <ul>
+          <li *ngFor="let item of project.stack">{{ item }}</li>
+        </ul>
+        <a [href]="project.link">Explore</a>
+      </article>
+    </div>
+  </main>
+</div>
